@@ -1,0 +1,8 @@
+{
+  "streams": [
+    {
+      "title": "HD Stream",
+      "url": "https://your-public-stream-server.com"
+    }
+  ]
+}
