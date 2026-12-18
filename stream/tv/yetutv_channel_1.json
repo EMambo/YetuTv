@@ -1,8 +1,8 @@
 {
   "streams": [
     {
-      "title": "HD Stream",
-      "url": "https://your-public-stream-server.com"
+      "title": "Channel One (Live)",
+      "url": "https://iptv-org.github.io/iptv/languages/sw.m3u"
     }
   ]
 }

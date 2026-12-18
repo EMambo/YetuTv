@@ -1,7 +1,6 @@
 import os
 import re
 import json
-import shutil
 
 M3U_FILE = "playlist.m3u"
 ADDON_ID = "com.emambo.yetutv.addon"
@@ -46,11 +45,6 @@ def parse_m3u(filepath):
     return channels
 
 def build_stremio_files(channels):
-    # Clean old generated folders to prevent stale files
-    for folder in ["catalog", "stream"]:
-        if os.path.exists(folder):
-            shutil.rmtree(folder)
-
     os.makedirs("catalog/tv", exist_ok=True)
     os.makedirs("stream/tv", exist_ok=True)
 

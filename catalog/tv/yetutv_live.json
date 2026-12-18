@@ -4,8 +4,11 @@
       "id": "yetutv_channel_1",
       "type": "tv",
       "name": "Channel One",
-      "poster": "https://example.com",
-      "posterShape": "square"
+      "posterShape": "square",
+      "genres": [
+        "Live TV"
+      ],
+      "poster": "https://example.com"
     }
   ]
 }
