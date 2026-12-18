@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="channel_1" tvg-name="Channel One" tvg-logo="https://example.com" group-title="Live TV",Channel One
+https://iptv-org.github.io/iptv/languages/sw.m3u
