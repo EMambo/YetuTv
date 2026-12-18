@@ -1,0 +1,16 @@
+{
+  "id": "com.emambo.yetutv.addon",
+  "version": "1.0.0",
+  "name": "YetuTv Live",
+  "description": "Live TV streams for YetuTv",
+  "resources": ["catalog", "stream"],
+  "types": ["tv"],
+  "idPrefixes": ["yetutv_"],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "yetutv_live",
+      "name": "Live Channels"
+    }
+  ]
+}
